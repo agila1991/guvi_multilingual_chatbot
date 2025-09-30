@@ -1,7 +1,7 @@
-GUVI-Multilingual-GPT-Chatbot
+**GUVI-Multilingual-GPT-Chatbot**
 GUVI CHATBOT
 
-Problem Statement
+*Problem Statement*
 Building a multilingual chatbot capable of understanding and responding to user queries in multiple languages presents a unique challenge. The chatbot must translate non-English inputs into English, process these using a fine-tuned GPT model, and then translate the responses back to the user’s original language. This ensures seamless, accurate, and natural interactions across different languages.
 
 The chatbot should be deployed on platforms like Hugging Face Spaces or AWS, featuring a clean and interactive UI to provide real-time conversational assistance. This will enhance the learning experience for GUVI platform users by offering personalized support in their preferred language.
